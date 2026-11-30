@@ -230,6 +230,10 @@ try {
 
             <div class="card">
                 <h2>Productos</h2>
+                <div class="actions">
+                    <a href="api/exportar.php" target="_blank" class="btn btn-secondary">Ver JSON </a>
+                    <a href="api/exportar.php?descargar=1" class="btn btn-primary">Descargar JSON </a>
+                                </div>
                 <input id="buscar" placeholder="Buscar..."/>
                 <div class="table-wrap">
                     <table id="tabla-productos">
