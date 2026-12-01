@@ -254,11 +254,11 @@ try {
                                 </tr>
                             <?php else: ?>
                                 <?php foreach ($productos as $prod): ?>
-                                    <tr class="<?= ((int)$prod['stock'] <= (int)$prod['stock_minimo']) ? 'stock-bajo' : '' ?>">
+                                    <tr>
                                         <td><?= e($prod['codigo']) ?></td>
                                         <td><?= e($prod['nombre']) ?></td>
                                         <td><?= e($prod['categoria']) ?></td>
-                                        <td><strong><?= (int)$prod['stock'] ?></strong></td>
+                                        <td class="<?= ((int)$prod['stock'] <= (int)$prod['stock_minimo']) ? 'stock-bajo' : 'stock-normal' ?>"><strong><?= (int)$prod['stock'] ?></strong></td>
                                         <td><?= (int)$prod['stock_minimo'] ?></td>
                                         <td>$<?= number_format((float)$prod['precio'], 2) ?></td>
                                     </tr>

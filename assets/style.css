@@ -23,6 +23,12 @@ header p {
     margin: 0;
     color: #dbeafe;
 }
+.stock-bajo{
+    background-color: #ce1d1d;
+}
+.stock-normal{
+    background-color: #32c61b;
+}
 main {
     padding: 28px 0 48px;
 }
