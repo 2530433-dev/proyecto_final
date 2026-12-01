@@ -9,7 +9,7 @@ $h = fn($v) => e((string)$v);
 $vistaActiva = (($_GET['vista'] ?? '') === 'pf') ? 'pf' : 'portada';
 $error       = $_GET['err'] ?? '';
 $mensajeOk   = $_GET['ok'] ?? '';
-
+//asignar los valores de las tablas en variables
 try {
     $pdo         = db();
     $categorias  = consultarCategorias($pdo);
