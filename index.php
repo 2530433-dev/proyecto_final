@@ -318,6 +318,13 @@ try {
                 title="Manual de usuario"
                 style="border: none;"
             ></iframe>
+            <iframe
+                src="Manual Tecnico.pdf"
+                width="100%"
+                height="1000px"
+                title="Manual de usuario"
+                style="border: none;"
+            ></iframe>
         </section>
 
         <section id="vista-videos" class="vista <?= $vistaActiva === 'videos' ? 'active' : '' ?>" style="text-align: center;">
