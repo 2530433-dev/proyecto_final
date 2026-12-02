@@ -38,3 +38,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
+document.querySelector("#listaVideos").addEventListener("change", (e) => {
+        document.querySelector("#reproductor").src = `https://www.youtube.com/embed/${e.target.value}`;
+});

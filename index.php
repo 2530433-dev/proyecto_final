@@ -47,6 +47,12 @@ try {
                 <button type="button" class="nav-btn <?= $vistaActiva === 'pf' ? 'active' : '' ?>" data-vista="pf">
                     PF
                 </button>
+                <button type="button" class="nav-btn <?= $vistaActiva === 'manuales' ? 'active' : '' ?>" data-vista="manuales">
+                    Manuales
+                </button>
+                <button type="button" class="nav-btn <?= $vistaActiva === 'videos' ? 'active' : '' ?>" data-vista="videos">
+                    Videos
+                </button>
                 <button type="button" class="nav-btn <?= $vistaActiva === 'conclusiones' ? 'active' : '' ?>" data-vista="conclusiones">
                     Conclusiones
                 </button>
@@ -302,6 +308,37 @@ try {
                     </table>
                 </div>
             </div>
+        </section>
+
+        <section id="vista-manuales" class="vista <?= $vistaActiva === 'manuales' ? 'active' : '' ?>">
+            <iframe
+                src="Manual_de_usuario.pdf"
+                width="100%"
+                height="1000px"
+                title="Manual de usuario"
+                style="border: none;"
+            ></iframe>
+        </section>
+
+        <section id="vista-videos" class="vista <?= $vistaActiva === 'videos' ? 'active' : '' ?>" style="text-align: center;">
+            <br>
+            <label style="font-size: 30px;" for="listaVideos">Elige un video</label>
+            <br>
+            <br>
+            <select id="listaVideos">
+                <option value="c73_noI4ASg?si=I_h1ZYF1Lmkrbc70">Presentacion del proyecto y analisis de requisitos | Kevin Torres</option>
+                <option value="G8KHj-gIPqI?si=0hAdiM410i2sjY77">Navegacion por vistas con JS | Kevin Torres</option>
+                <option value="fNSUplplKXA?si=0octM3n55S5JGwGX">Conexion a MySQL con PDO | Kevin Torres</option>
+                <option value="qeV82yQyaZI?si=GcQKP4k2g6dr8C46">Modelo de datos en MySQL | Kevin Torres</option>
+                <option value="buzexxwjHhY?si=l52jMZQdJA2lEfCk">Creacion del server con base de datos | Gael Alonso</option>
+                <option value="9pb0IlyYRAY?si=fV7pVmLJvvrbw8Wx">Explicacion de guardado y consulta | Gael Alonso</option>
+                <option value="uBuzYAkAya0?si=plreJPiP0P_EwVZb">Avance de formulario del index | Gael Alonso</option>
+                <option value="pgo05J5p2DY?si=hVHL7hiVn5GFUxt7">Exportación del inventario a JSON | Kevin Torres</option>
+                
+            </select>
+            <br>
+            <br>
+            <iframe id="reproductor" width="1120" height="630" src="https://www.youtube.com/embed/c73_noI4ASg?si=I_h1ZYF1Lmkrbc70" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </section>
 
         <section id="vista-conclusiones" class="vista <?= $vistaActiva === 'conclusiones' ? 'active' : '' ?>">
