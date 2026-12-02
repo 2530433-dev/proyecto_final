@@ -318,6 +318,7 @@ try {
                 title="Manual de usuario"
                 style="border: none;"
             ></iframe>
+            <br><br><br>
             <iframe
                 src="Manual Tecnico.pdf"
                 width="100%"
