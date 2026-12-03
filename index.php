@@ -342,6 +342,11 @@ try {
                 <option value="9pb0IlyYRAY?si=fV7pVmLJvvrbw8Wx">Explicacion de guardado y consulta | Gael Alonso</option>
                 <option value="uBuzYAkAya0?si=plreJPiP0P_EwVZb">Avance de formulario del index | Gael Alonso</option>
                 <option value="pgo05J5p2DY?si=hVHL7hiVn5GFUxt7">Exportación del inventario a JSON | Kevin Torres</option>
+                <option value="PtmXGtmGjqI?si=-xl78fpMJ-ghEFqP">Manual Tecnico | Kevin Torres</option>
+                <option value="yTI3Yt_4ETs?si=iEl8PH9aGbpEZANa">Manual de Usuario | Kevin Torres</option>
+                <option value="7fpEOUYIXtQ?si=QCYrYwOiwyE3pBIX">Explicacion de extras | Gael Alonso</option>
+                <option value="XQnm0CvY7DE?si=pNARnSII4BT25cuY">Explicacion de css | Gael Alonso</option>
+                <option value="MFh-nbunX7Y?si=yWOUBuILtZje10u8">Pruebas del proyecto | Gael Alonso</option>
                 
             </select>
             <br>
